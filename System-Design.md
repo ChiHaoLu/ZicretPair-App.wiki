@@ -15,7 +15,7 @@
 1. Molly logins and connects to the Gitcoin Passport with her EVM-compatible account (e.g. Optimism, Linea), and updates her score.
 4. Molly creates her personal profile in `ZicretPair Board`, then encrypts `privateInfo` to get the `EncryptedInfo`, which will be used for PSI calculation.
 ```json
-LocalProfile = {
+LocalProfile: {
     "publicInfo": {
         "MBTI": "ESTJ"
     },
@@ -41,7 +41,7 @@ LocalProfile = {
     }
 }
 
-EncryptedInfo = {
+EncryptedInfo: {
     "publicInfo": { ... },
     "privateInfo": { ... }
 }
@@ -59,7 +59,7 @@ pairRequest = {
 6. When receiving a `pairRequest`, Alfred can calculate the `matchScore` for his and Molly's `EncryptedInfo`. *At this time, they haven't known each other's private information.*
 5. If the `matchScore` of Molly's `EncryptedInfo` satisfies Alfred's requirement, he can send an `pairApprovement` to Molly.
 ```json
-pairApprovement = {
+pairApprovement: {
     "target": <Molly's Address>,
     "pubKey": <Alfred's Public Key>,
     "encryptedInfo": <Alfred's EncryptedInfo>
