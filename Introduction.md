@@ -1,6 +1,6 @@
 
 
-### Link Tree
+## Link Tree
 
 - Demo
     - [Demo Video](https://)
@@ -25,7 +25,7 @@
     - **`MintClub`**: Use MintClub to [free-code deploy](https://sepolia.etherscan.io/tx/0x4cf6a745b794a9384d1dede559114189549d52df1bd6e1dd568df418ff647e9a) NFT on Sepolia
 
 
-### Key Features
+## Key Features
 
 ZicretPair combines blockchain technology, privacy-centric features, and decentralized principles to create a platform where genuine connections thrive. Welcome to ZicretPair, where privacy meets connection, setting a new standard for online social matching.
 
@@ -38,7 +38,7 @@ ZicretPair combines blockchain technology, privacy-centric features, and decentr
 4. **Secure Contact Exchange (ECDH):**
    ZicretPair prioritizes user safety by revealing contact information only after a successful match. This ensures that personal details are disclosed only when both parties express mutual interest, enhancing the authenticity and security of connections.
 
-### Team & Background
+## Team & Background
 
 - **Team Name: うさみ (Usami)**
 - **Member Amount:** 1
@@ -46,5 +46,3 @@ ZicretPair combines blockchain technology, privacy-centric features, and decentr
 | Member | Introduction | Contact |
 | :--------: | -------- | --- |
 | ![Alfred](https://hackmd.io/_uploads/r13fgaZC6.jpg) [Alfred Lu](https://www.chihaolu.me/) | A Blockchain Developer at imToken Labs in Taiwan. My current focus is on researching Account Abstraction, Layer 2 solutions, and ZKP. I'm actively involved in several open-source projects, especially those related to StarkNet and AA.| Telegram: [@Alfred_Lu](https://t.me/)|
-
----
