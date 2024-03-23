@@ -1,6 +1,4 @@
-## System Design
-
-### Glossary
+## Glossary
 
 | Term | Definition | 
 | :--------: | -------- |
@@ -10,7 +8,7 @@
 |[PSI](https://en.wikipedia.org/wiki/Private_set_intersection)|Private set intersection is a secure multiparty computation cryptographic technique that allows two parties holding sets to compare encrypted versions of these sets in order to compute the intersection. In this scenario, neither party reveals anything to the counterparty except for the elements in the intersection.|
 |[ECDH](https://en.wikipedia.org/wiki/Elliptic-curve_Diffie%E2%80%93Hellman)|Elliptic-curve Diffie–Hellman (ECDH) is a key agreement protocol that allows two parties, each having an elliptic-curve public–private key pair, to establish a shared secret over an insecure channel. This shared secret may be directly used as a key, or to derive another key. The key, or the derived key, can then be used to encrypt subsequent communications using a symmetric-key cipher. It is a variant of the Diffie–Hellman protocol using elliptic-curve cryptography.|
 
-### Workflow
+## Workflow
 
 ![Zicret Pair](https://hackmd.io/_uploads/SJYcBFuRa.png)
 
