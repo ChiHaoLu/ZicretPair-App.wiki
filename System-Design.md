@@ -49,7 +49,7 @@ EncryptedInfo: {
 3. Deploy `EncryptedInfo` to the ZicretPair.
 3. Molly grabs each **online** user's `EncryptedInfo`, loads their `Default Humanity Score`, and calculates the `matchScore` with PSI.
 4. If there is somebody's `matchScore` satisfying Molly's requirement, she can send `pairRequest` to this user (assume it is Alfred). The `pairRequest` will including the public value of Diffie Hellman Key Exchange.
-```json
+```
 pairRequest = {
     "target": <Alfred's Address>,
     "pubKey": <Molly's Public Key>,
